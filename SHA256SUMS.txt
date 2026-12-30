@@ -1,0 +1,1 @@
+bfe56577cf71233954b0fb69988e563bbea30629113d1b306c2c255b3c2f7c7b  LedgerLive-2.147.0-windows-x64.exe
